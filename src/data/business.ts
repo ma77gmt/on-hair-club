@@ -1,0 +1,25 @@
+export const business = {
+  name: "On Hair Club",
+  tagline: "Peluquería en A Coruña con estilo, técnica y atención personalizada.",
+  description:
+    "Especialistas en corte, color y cuidado capilar en A Coruña. Reserva tu cita de forma rápida y sencilla.",
+  phone: "+34 600 000 000",
+  whatsapp: "34600000000",
+  email: "hola@onhairclub.com",
+  address: "Calle Ejemplo 123",
+  city: "A Coruña",
+  postalCode: "15001",
+  country: "España",
+  booksyUrl: "https://booksy.com/",
+  instagramUrl: "https://instagram.com/",
+  mapsUrl: "https://maps.google.com/",
+  hours: [
+    { day: "Lunes", hours: "9:30 - 18:30" },
+    { day: "Martes", hours: "9:30 - 18:30" },
+    { day: "Miércoles", hours: "9:30 - 18:30" },
+    { day: "Jueves", hours: "9:30 - 18:30" },
+    { day: "Viernes", hours: "9:30 - 19:30" },
+    { day: "Sábado", hours: "10:00 - 14:00" },
+    { day: "Domingo", hours: "Cerrado" },
+  ],
+}
