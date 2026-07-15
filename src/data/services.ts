@@ -3,7 +3,7 @@ export const services = [
     title: "Corte y peinado",
     description:
       "Cortes personalizados adaptados a tu estilo, textura y rutina diaria.",
-    price: "Desde 18€",
+    price: "Desde 17€",
   },
   {
     title: "Color",

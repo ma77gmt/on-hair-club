@@ -1,42 +1,48 @@
 const benefits = [
   {
-    title: "Atención personalizada",
+    title: "Direction",
     description:
-      "Cada servicio se adapta a tu estilo, tus facciones y las necesidades reales de tu cabello.",
+      "Cada decisión, desde el servicio hasta el espacio, responde a una idea de marca clara y reconocible.",
   },
   {
-    title: "Técnica y resultado",
+    title: "Precision",
     description:
-      "Trabajamos para conseguir acabados cuidados, duraderos y coherentes con lo que buscas.",
+      "Trabajamos con técnica, criterio y atención al detalle para que el resultado esté a la altura de la experiencia.",
   },
   {
-    title: "Experiencia cómoda",
+    title: "Atmosphere",
     description:
-      "Queremos que reservar, llegar y salir satisfecha sea un proceso sencillo y agradable.",
+      "La cita no empieza en el espejo, empieza en el momento en que entras en el espacio y conectas con el ambiente.",
   },
 ]
 
 export function BenefitsSection() {
   return (
-    <section className="bg-neutral-50">
-      <div className="mx-auto max-w-6xl px-6 py-20">
-        <div className="max-w-2xl">
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-neutral-700">
-            Por qué elegirnos
+    <section className="bg-[#f3f3ee]">
+      <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="max-w-3xl">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#54582f]">
+            Why On Hair Club
           </p>
-          <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
-            Una peluquería donde la atención importa tanto como el resultado
+
+          <h2 className="mt-5 text-[clamp(2.3rem,5vw,4.2rem)] font-extrabold uppercase leading-[0.95] tracking-tight text-neutral-950">
+            A modern salon
+            <br />
+            built with intention
           </h2>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <div className="mt-14 grid gap-6 md:grid-cols-3">
           {benefits.map((benefit) => (
             <article
               key={benefit.title}
-              className="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-neutral-200"
+              className="rounded-[2rem] border border-neutral-200 bg-white p-8 transition hover:border-[#54582f]/30"
             >
-              <h3 className="text-xl font-semibold">{benefit.title}</h3>
-              <p className="mt-4 leading-7 text-neutral-700">
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#54582f]">
+                {benefit.title}
+              </p>
+
+              <p className="mt-5 text-lg leading-8 text-neutral-800">
                 {benefit.description}
               </p>
             </article>
